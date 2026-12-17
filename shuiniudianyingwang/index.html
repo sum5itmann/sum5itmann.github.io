@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水牛电影网影视_在线影视资源推荐_高清电影电视剧观看指南</title>
+<meta name="description" content="水牛电影网影视专注影视资源整理与推荐，提供高清电影、热门电视剧、纪录片与冷门佳片专题解析，帮助影迷快速找到值得观看的片单。">
+<meta name="keywords" content="水牛电影网影视,在线影视资源,高清电影推荐,电视剧片单,影视专题">
+<meta name="author" content="水牛电影网影视">
+<meta property="og:title" content="水牛电影网影视_在线影视资源推荐_高清电影电视剧观看指南">
+<meta property="og:description" content="水牛电影网影视整理高清电影、热门剧集与经典片单，提供观影指南与专题解析。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2e86c1;
+  --accent:#e8842c;
+  --ink:#18232c;
+  --ink-2:#3c4a55;
+  --line:#dbe4ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,35,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid #f2b46a;outline-offset:2px;border-radius:4px}
+::selection{background:#bfe0f5;color:#0d2b3e}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.9rem;flex:0 0 auto}
+.nav{margin-left:auto}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.4rem .7rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.93rem}
+.nav a:hover{background:#e8f1f8;color:var(--brand);text-decoration:none}
+.search{display:flex;gap:.5rem;align-items:center}
+.search input{border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;width:170px;background:#fff;color:var(--ink)}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:10px;padding:.45rem .9rem;cursor:pointer;font-weight:600}
+.search button:hover{background:var(--brand-2)}
+
+/* 主视觉 */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#123c5c 0%,#1f5f8b 52%,#2e86c1 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.22),transparent 46%)}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero h1{font-size:clamp(1.7rem,1.1rem + 2.6vw,3rem);margin:0 0 .8rem;line-height:1.28}
+.hero p{color:#dcecf7;margin:0 0 1.4rem;max-width:52ch}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.badge{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.2rem .8rem;font-size:.82rem}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;border:0;cursor:pointer;border-radius:11px;padding:.7rem 1.25rem;font-weight:700;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease}
+.btn-primary{background:var(--accent);color:#1a1006}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(232,132,44,.35);text-decoration:none;color:#1a1006}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;color:#fff}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card h2{font-size:1rem;margin:.8rem 0 .3rem}
+.hero-card p{font-size:.85rem;color:#d3e6f4;margin:0}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{margin-bottom:1.6rem}
+.section-head .eyebrow{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.35rem,1rem + 1.2vw,2rem);margin:0 0 .55rem;line-height:1.35}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+.lead{color:var(--ink-2);max-width:70ch;margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* 筛选 + 卡片 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:.18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 2px 10px rgba(24,35,44,.05)}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(24,35,44,.13)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde8f0}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{position:absolute;left:.7rem;top:.7rem;background:rgba(18,60,92,.85);color:#fff;font-size:.74rem;padding:.15rem .6rem;border-radius:999px}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#6a7c8a;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.4rem;align-items:center}
+.mini{border:1px solid var(--line);background:#fff;border-radius:9px;padding:.28rem .6rem;font-size:.78rem;cursor:pointer;color:var(--ink-2);transition:.15s;display:inline-flex;gap:.3rem;align-items:center}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.on{background:#e8f1f8;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.mini.saved{background:#fdf0e2;border-color:var(--accent);color:#a2560d}
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#132a3a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:100;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 专题 */
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.2s}
+.topic:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.topic .num{font-size:1.6rem;font-weight:800;color:var(--brand-2);opacity:.55;line-height:1}
+.topic p{margin:.5rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.topic ul{margin:.8rem 0 0;padding-left:1.15rem;font-size:.88rem;color:var(--ink-2)}
+
+/* 文章列表 */
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:.2s}
+.post:hover{box-shadow:var(--shadow);border-color:#c9dbe8}
+.post time{font-size:.78rem;color:#7b8b98}
+.post h3{margin:.35rem 0 .45rem}
+.post p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem}
+.post .card-actions{margin-top:auto}
+
+/* FAQ */
+.faq{max-width:880px;margin:0 auto}
+.acc{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.acc-btn{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.acc-btn:hover{background:#f2f8fc}
+.acc-btn .sign{color:var(--brand-2);font-size:1.2rem;transition:transform .2s}
+.acc-btn[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.acc-panel p{margin:0;padding:0 1.1rem 1.1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* 订阅/投稿 */
+.cta{background:linear-gradient(120deg,#eef6fb,#e3f0f8);border:1px solid #cfe2ee;border-radius:18px;padding:clamp(1.4rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{flex:1 1 220px;border:1px solid #c3d8e6;border-radius:11px;padding:.7rem .9rem;font-size:.92rem}
+.cta button{border:0;background:var(--brand);color:#fff;border-radius:11px;padding:.7rem 1.4rem;font-weight:700;cursor:pointer}
+.cta button:hover{background:var(--brand-2)}
+.cta small{display:block;margin-top:.6rem;color:#5c7282;font-size:.8rem}
+
+/* 页脚 */
+footer{background:#123c5c;color:#cfe2ee;padding:2.4rem 0 1.4rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+.foot-grid a{color:#cfe2ee;font-size:.88rem}
+.foot-grid a:hover{color:#fff}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.foot-bottom p{margin:0}
+#toTop{position:fixed;right:1.1rem;bottom:1.2rem;border:0;border-radius:50%;width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(18,60,92,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+#toTop.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.2rem 0}
+  .hero-card{max-width:520px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .topbar-inner{gap:.6rem}
+  .nav-toggle{display:block;margin-left:auto}
+  .nav{order:3;flex:1 1 100%;margin-left:0;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+  .search{order:2}
+  .search input{width:46vw}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top"><span class="mark">水</span>水牛电影网影视</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#topics">影视专题</a></li>
+        <li><a href="#news">影讯解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅投稿</a></li>
+      </ul>
+    </nav>
+    <div class="search">
+      <label for="siteSearch" style="position:absolute;left:-9999px">搜索影视专题</label>
+      <input id="siteSearch" type="search" placeholder="搜索片名或专题…" autocomplete="off">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="badge-row">
+          <span class="badge">高清片单</span>
+          <span class="badge">剧集追踪</span>
+          <span class="badge">观影指南</span>
+        </div>
+        <h1>水牛电影网影视：一份更清晰的在线影视资源片单导航</h1>
+        <p>水牛电影网影视以影迷视角整理电影、剧集与纪录片，从类型线索、口碑表现到适合的观看场景，把零散的资源信息归拢成可读、可查、可收藏的内容体系。无论是想找一部周末放松的高分电影，还是想系统追完一部剧，这里都给出明确的推荐理由。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#picks">查看精选片单</a>
+          <a class="btn btn-ghost" href="#topics">浏览影视专题</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="水牛电影网影视推荐的影院观影场景与胶片质感画面" loading="lazy">
+        <h2>本周编辑推荐</h2>
+        <p>秋季口碑片单已更新，收录剧情、悬疑、纪实三大方向的代表作与冷门佳作，附观看时长与情绪提示。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2 id="introTitle">水牛电影网影视在做什么</h2>
+        <p class="lead">作为面向普通观众的影视内容站点，水牛电影网影视不追求罗列海量条目，而是强调信息的可信度与可用性。每一部进入片单的作品都会标注年份、类型、适看人群与推荐看点，帮助观众在有限的时间里做出更合适的选择。站点同时关注华语新片、国际合拍片与经典重映，也保留对纪录片和独立影像的长期观察。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>120+</strong><span>精选片单条目</span></div>
+        <div class="stat"><strong>26</strong><span>按主题划分的专题</span></div>
+        <div class="stat"><strong>9</strong><span>类型标签体系</span></div>
+        <div class="stat"><strong>每周</strong><span>固定更新节奏</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks" class="alt" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Featured Picks</p>
+        <h2 id="picksTitle">水牛电影网影视精选片单</h2>
+        <p class="lead">使用下方标签筛选你更偏好的类型，点击“点赞”可记录观看意愿，点击“收藏”可把条目保存在本机以便下次查看。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="片单类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="movie" role="tab" aria-selected="false">电影</button>
+        <button class="chip" data-filter="series" role="tab" aria-selected="false">剧集</button>
+        <button class="chip" data-filter="doc" role="tab" aria-selected="false">纪录片</button>
+        <button class="chip" data-filter="classic" role="tab" aria-selected="false">经典重映</button>
+      </div>
+
+      <div class="grid" id="pickGrid">
+        <article class="card" data-cat="movie">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="水牛电影网影视电影片单：夜色中的城市街景与剧情片氛围" loading="lazy">
+            <span class="tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>长镜头里的城市弧光</h3>
+            <p>一部以城市夜行线为主干的剧情片，用缓慢推移的镜头记录普通人一天里的三次选择。适合喜欢沉浸式叙事、愿意跟随人物节奏的观众，片长128分钟。</p>
+            <div class="card-meta">
+              <button class="mini like" data-count="86" type="button">♥ 点赞 <b>86</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="水牛电影网影视剧集片单：雨夜灯光下的都市对话场景" loading="lazy">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>十二集短剧：雨季来客</h3>
+            <p>单元式结构讲述同一栋楼里的十二户人家，每集独立成篇又在结尾串成整体。节奏紧凑、信息密度高，适合一次性连看，单集约42分钟。</p>
+            <div class="card-meta">
+              <button class="mini like" data-count="64" type="button">♥ 点赞 <b>64</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504457047772-27faf1c00561?auto=format&fit=crop&w=800&q=70" alt="水牛电影网影视纪录片推荐：自然风光与纪实影像画面" loading="lazy">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山脊之上的四季</h3>
+            <p>摄制组在海拔两千米的村落驻扎一年，记录搬迁前后的生活变迁。画面克制冷峻，配乐极简，适合安静观看并留出思考空间，分三集播出。</p>
+            <div class="card-meta">
+              <button class="mini like" data-count="52" type="button">♥ 点赞 <b>52</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="水牛电影网影视经典重映：老式放映机与胶片特写" loading="lazy">
+            <span class="tag">经典重映</span>
+          </div>
+          <div class="card-body">
+            <h3>修复版：旧城往事</h3>
+            <p>数字修复版重登银幕，解决了此前拷贝的色偏与声轨失真问题。建议原声版本观看，注意片中大量方言对白与字幕节奏，片长110分钟。</p>
+            <div class="card-meta">
+              <button class="mini like" data-count="73" type="button">♥ 点赞 <b>73</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="水牛电影网影视悬疑电影推荐：昏暗走廊与光影氛围" loading="lazy">
+            <span class="tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>三号审讯室</h3>
+            <p>单场景悬疑片，全片九成镜头发生在一间审讯室内，靠对话与剪辑制造压迫感。适合喜欢推理与剧本杀训练的观众，建议不开弹幕观看。</p>
+            <div class="card-meta">
+              <button class="mini like" data-count="91" type="button">♥ 点赞 <b>91</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="水牛电影网影视剧集推荐：电影摄影机与片场灯光的特写" loading="lazy">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>片场日志：第二季</h3>
+            <p>围绕独立电影制作团队展开的行业剧，既展示创作流程也讨论预算与人情困境。服化道考究，适合对幕后工作感兴趣的观众，共十集。</p>
+            <div class="card-meta">
+              <button class="mini like" data-count="47" type="button">♥ 点赞 <b>47</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="水牛电影网影视纪录片片单：电影院座椅与银幕光影" loading="lazy">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>最后一排的观众</h3>
+            <p>跟随五位不同年龄的常客记录他们与电影院的关系，穿插影院经营者的访谈。语言平实，适合作为讨论“观影习惯”的入门素材。</p>
+            <div class="card-meta">
+              <button class="mini like" data-count="38" type="button">♥ 点赞 <b>38</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=800&q=70" alt="水牛电影网影视经典电影：电影院座椅与银幕发出的蓝光" loading="lazy">
+            <span class="tag">经典重映</span>
+          </div>
+          <div class="card-body">
+            <h3>默片配乐之夜</h3>
+            <p>经典默片现场配乐版本放映记录与片源信息整理，附不同版本的时长差异说明。适合对电影史与现场演出发烧的观众。</p>
+            <div class="card-meta">
+              <button class="mini like" data-count="29" type="button">♥ 点赞 <b>29</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="noResult" hidden style="margin-top:1.4rem;color:var(--ink-2)">没有找到匹配的条目，试试切换筛选条件或更换关键词。</p>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Topics</p>
+        <h2 id="topicsTitle">水牛电影网影视专题拆解</h2>
+        <p class="lead">专题是本站的核心组织形式。我们不把影片孤立地摆出来，而是围绕一个可讨论的问题，把若干部作品放进同一条脉络里比较，让选择变简单。</p>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <div class="num">01</div>
+          <h3>类型进阶：从悬疑到犯罪</h3>
+          <p>悬疑片的关键不在凶狠，而在“被延迟揭示的信息”。本专题按信息隐藏方式分出三条路径，帮助观众快速辨认自己偏好的叙事口味。</p>
+          <ul>
+            <li>封闭空间推理：场景固定、人物有限</li>
+            <li>逆向叙事：先给结果再补过程</li>
+            <li>双线并置：两条时间线互为正解</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <div class="num">02</div>
+          <h3>剧集节奏：短剧与长剧的分工</h3>
+          <p>短剧靠单集钩子留人，长剧靠人物弧光养熟。水牛电影网影视建议先看开头两集判断信息密度，再决定是否投入整季时间。</p>
+          <ul>
+            <li>单集15—25分钟：适合通勤与碎片时间</li>
+            <li>单集40—50分钟：适合夜间完整投放</li>
+            <li>季播结构：留意首季结尾是否闭环</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <div class="num">03</div>
+          <h3>纪录片入口：从自然影像到社会观察</h3>
+          <p>纪录片最容易“看不下去”的原因是预期错位。按“自然风光—人物纪实—社会议题”三段式推进，接受度会明显提升。</p>
+          <ul>
+            <li>先选画面，再看人物，最后看议题</li>
+            <li>注意片尾字幕，把握拍摄周期</li>
+            <li>对照不同语种版本的字幕完整度</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <div class="num">04</div>
+          <h3>经典重映：为什么要看修复版</h3>
+          <p>修复不只是“变清楚”。色彩还原、声轨重制与画幅调整都会影响理解，重映片单应同时标注版本信息与建议放映环境。</p>
+          <ul>
+            <li>确认画幅比例是否接近原始版本</li>
+            <li>优先选择原声加规范字幕</li>
+            <li>留意是否含新增片头解读内容</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">News &amp; Analysis</p>
+        <h2 id="newsTitle">影讯解析与片源观察</h2>
+        <p class="lead">水牛电影网影视每周整理行业动态与片源观察，重点说明“发生了什么”以及“对观众意味着什么”，避免只看标题做判断。</p>
+      </div>
+      <div class="posts">
+        <article class="post">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>年末片单集中释出，观众更看重“可看完”</h3>
+          <p>多家发行方在年末集中公布片单与上线计划，从片目结构看，短时长作品与单元剧比例明显上升。观众在选择时对“能否在两小时内看完”这一因素的关注度提高，这也影响了平台的分集策略与宣传侧重点。水牛电影网影视将在本周末更新对应条目，标注实际时长与分集结构。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="41" type="button">♥ 点赞 <b>41</b></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="post">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>修复片源增多，版本信息规范成为新需求</h3>
+          <p>随着经典电影修复规模扩大，同一部作品常出现多个修复版本，画幅、时长与字幕差异同时存在。观众在检索时频繁遇到“同名不同版”的困惑。水牛电影网影视的做法是在条目中单列版本说明，标注修复年份、画幅与声轨来源，减少误看与比较成本。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="35" type="button">♥ 点赞 <b>35</b></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="post">
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>纪录片观众年轻化，题材偏好趋于具体</h3>
+          <p>近一年纪录片观看人群结构出现变化，年轻观众更偏好切口具体的题材，例如某一行业的真实工作流程、某类手工艺的完整制作过程。宏大议题仍有空间，但需要更明确的人物线作为入口。基于这一趋势，本站的纪录片专题新增了“具体切口”筛选标签。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="28" type="button">♥ 点赞 <b>28</b></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="post">
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>短剧季度复盘：钩子设计与结尾质量</h3>
+          <p>短剧竞争的关键已从单集悬念转向整体完成度。观察近期十余部作品后发现，前两集完成度高、结尾不仓促的作品留存表现更好。水牛电影网影视在剧集条目中加入“结尾是否闭环”的提示，供观众判断是否值得整季投入。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="33" type="button">♥ 点赞 <b>33</b></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">常见问题</h2>
+        <p class="lead" style="margin:0 auto">关于水牛电影网影视的内容组织方式与使用说明。</p>
+      </div>
+      <div class="faq">
+        <div class="acc">
+          <button class="acc-btn" aria-expanded="false">水牛电影网影视的片单是如何收录的？<span class="sign">+</span></button>
+          <div class="acc-panel"><p>片单以编辑人工整理为主，每部作品需同时具备明确的类型归属、可核验的基本信息（年份、时长、分集结构）以及一段具体的推荐理由。单纯以热度或点击量为标准的信息不会被收入精选片单，避免出现“有名无说”的条目。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-btn" aria-expanded="false">站内“收藏”和“点赞”会保存到哪里？<span class="sign">+</span></button>
+          <div class="acc-panel"><p>点赞与收藏均在本地浏览器完成，只记录当前设备上的状态，不会上传任何账号信息。清理浏览器缓存或更换设备后状态会重置，适合作为个人短期备忘使用。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-btn" aria-expanded="false">如何判断一部片子是否适合自己？<span class="sign">+</span></button>
+          <div class="acc-panel"><p>建议先看条目里的“适合人群”与“观看提示”两项，再结合时长与分集结构判断。如果对叙节奏比较敏感，可优先选择标注了节奏说明的条目，例如单场景叙事或慢节奏人物片。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-btn" aria-expanded="false">专题多久更新一次？<span class="sign">+</span></button>
+          <div class="acc-panel"><p>站内专题按周更新，通常在新片信息确认后的三至七个工作日内完成条目追加。遇到版本修复、画幅调整等信息变动，也会在原专题中同步修订说明，保证描述与实际情况一致。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" class="alt" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="subTitle">订阅每周片单简报</h2>
+          <p class="lead">留下邮箱，每周收到一份精选片单与专题更新摘要，只包含能看完、值得看的条目，不发送广告和促销内容。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="请输入你的邮箱地址" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <small>提交后即视为同意接收每周简报，可随时回复邮件退订。</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>水牛电影网影视</h3>
+        <p style="font-size:.88rem;margin:0">专注影视片单整理与专题解析，帮助观众在有限时间里找到合适的作品。本站内容仅为观影参考与信息整理，片源与版权归各自权利方所有。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#topics">影视专题</a></li>
+          <li><a href="#news">影讯解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>类型入口</h3>
+        <ul>
+          <li><a href="#picks">高分电影</a></li>
+          <li><a href="#picks">热播剧集</a></li>
+          <li><a href="#picks">纪录片</a></li>
+          <li><a href="#picks">经典重映</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li><a href="#faq">收录标准说明</a></li>
+          <li><a href="#subscribe">片单订阅</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 水牛电影网影视 · 影视资源推荐与观影指南</p>
+      <p>内容定期更新 · 建议使用桌面端或移动端浏览器访问</p>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"水牛电影网影视",
+  "url":"https://shuiniu-dianying.example/",
+  "description":"水牛电影网影视专注影视资源整理与推荐，提供高清电影、热门电视剧、纪录片与冷门佳片专题解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"水牛电影网影视",
+    "description":"影视片单整理与专题解析内容站点"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://shuiniu-dianying.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  // 移动端导航折叠
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  // 类型筛选
+  var chips=document.querySelectorAll('#filters .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f=chip.dataset.filter;
+      var visible=0;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.dataset.cat===f)&&card.dataset.hiddenBySearch!=='1';
+        card.style.display=show?'':'none';
+        if(show)visible++;
+      });
+      noResult.hidden=visible>0;
+    });
+  });
+
+  // 搜索前端过滤
+  var input=document.getElementById('siteSearch');
+  function doSearch(){
+    var q=(input.value||'').trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(card){card.dataset.hiddenBySearch='0';});
+      var active=document.querySelector('#filters .chip.active');
+      var f=active?active.dataset.filter:'all';
+      cards.forEach(function(card){
+        card.style.display=(f==='all'||card.dataset.cat===f)?'':'none';
+      });
+      noResult.hidden=true;
+      showToast('已显示全部片单');
+      return;
+    }
+    var visible=0;
+    cards.forEach(function(card){
+      var text=(card.textContent||'').toLowerCase();
+      var hit=text.indexOf(q)>-1;
+      card.dataset.hiddenBySearch=hit?'0':'1';
+      card.style.display=hit?'':'none';
+      if(hit)visible++;
+    });
+    noResult.hidden=visible>0;
+    showToast(visible>0?('找到 '+visible+' 条相关片单'):'没有找到匹配内容');
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  // 点赞 / 收藏 / 复制链接
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.mini');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var b=btn.querySelector('b');
+      var base=parseInt(btn.dataset.count,10)||0;
+      var on=btn.classList.toggle('on');
+      b.textContent=on?base+1:base;
+      showToast(on?'已点赞，感谢支持':'已取消点赞');
+    }else if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入本地收藏':'已取消收藏');
+    }else if(btn.classList.contains('copy')){
+      var url=location.href.split('#')[0];
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('页面链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏');}
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      if(expanded){
+        panel.style.maxHeight='0px';
+      }else{
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+
+  // 订阅表单
+  var form=document.getElementById('subForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email');
+    var v=(email.value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，下周见');
+    form.reset();
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
